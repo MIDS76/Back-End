@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7b0b7f92-b7fc-4dc9-a57d-ed7add9d0db8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/API/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/app.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/logs/app.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/ApiApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/aspect/AbstractAspect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/aspect/LoggingAspect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/aspect/NotificationAspect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/config/AppConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/config/WebConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/config/WebSocketConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/controller/ChatController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/controller/ConselhoController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/controller/FormularioConselhoController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/controller/NotificacaoController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/controller/TurmaController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/controller/UsuarioController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/controller/exception/ExceptionHandlerController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/FormularioMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/mapper/ConselhoMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/mapper/NotificacaoMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/mapper/SalaChatMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/mapper/TurmaMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/mapper/UsuarioMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/ConselhoRequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/EmailUpdateDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/FinalizarConselhoDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/MensagemRequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/NotificacaoRequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/RequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/SalaChatRequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/TurmaRequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/request/UsuarioRequestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/ErrorResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/ExceptionResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/MensagemResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/NotificacaoResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/ResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/SalaChatResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/conselho/ConselhoResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/conselho/ConselhoSemTurmaResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/form/CampoFormularioResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/form/CampoPreConselhoProfessorResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/form/CampoPreConselhoResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/form/CampoPreConselhoUsuarioResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/turma/TurmaResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/turma/TurmaSemConselhoResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/user/UsuarioResponseDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/response/user/UsuarioSemTurmaDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/specification/TurmaFiltroDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/dto/specification/UsuarioFiltroDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/Log.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/Mensagem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/SalaChat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/Turma.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/conselho/Conselho.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/conselho/EtapasConselho.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/form/CampoFormulario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/form/CampoPreConselho.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/form/CampoPreConselhoProfessor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/form/CampoPreConselhoUsuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/notification/Notificacao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/notification/TipoNotificacao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/user/Usuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/entity/user/UsuarioRoles.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/model/event/LogEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/ConselhoRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/FormularioRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/LogRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/MensagemRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/NotificacaoRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/SalaChatRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/TurmaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/repository/UsuarioRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/ChatService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/ConselhoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/FormularioConselhoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/LogWriterService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/NotificacaoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/TurmaService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/UsuarioService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/specification/TurmaSpecification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/java/conselho/api/service/specification/UsuarioSpecification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/main/resources/comandos_dados_template.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/src/test/java/conselho/api/ApiApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2uGp1lVrDcIjGVc3Vd7ERBdVcKv" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.codeium.enabled": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Saymon/Documents/GitHub/Testes-java/java/API",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="ApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="api" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="conselho.api.ApiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.25659.39" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.25659.39" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7b0b7f92-b7fc-4dc9-a57d-ed7add9d0db8" name="Changes" comment="" />
+      <created>1741884553814</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1741884553814</updated>
+      <workItem from="1741884554855" duration="399000" />
+      <workItem from="1742229885231" duration="837000" />
+      <workItem from="1742650282036" duration="7000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+</project>
